@@ -1,0 +1,39 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "JYNOX.frame-perfect-sound",
+	"name": "Frame Perfect Sound",
+	"version": "v1.0.0",
+	"developer": "JYNOX",
+	"description": "Suena un sonidito cada vez que haces un salto frame perfect.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Activado",
+			"default": true
+		},
+		"tolerance": {
+			"type": "int",
+			"name": "Tolerancia (frames)",
+			"description": "Cuantos frames despues de aterrizar cuenta como frame perfect. 0 = el mismo frame exacto.",
+			"default": 1,
+			"min": 0,
+			"max": 10
+		},
+		"volume": {
+			"type": "float",
+			"name": "Volumen",
+			"default": 1.0,
+			"min": 0.0,
+			"max": 2.0,
+			"control": {
+				"slider": true
+			}
+		}
+	}
+}
